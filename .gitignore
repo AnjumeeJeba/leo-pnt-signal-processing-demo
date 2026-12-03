@@ -1,0 +1,45 @@
+# MATLAB autosave and temporary files
+*.asv
+*.autosave
+*.m~
+*.mex*
+*.slxc
+slprj/
+codegen/
+
+# MATLAB generated data and figures
+*.mat
+*.fig
+
+# Simulation outputs
+outputs/
+results/
+cache/
+logs/
+*.log
+
+# Confidential research documents
+*.xlsx
+*.xls
+*.docx
+*.pdf
+*.zip
+research/
+private/
+manuscripts/
+
+# Credentials and sensitive files
+.env
+.env.*
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
