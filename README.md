@@ -1,6 +1,3 @@
-# leo-pnt-signal-processing-demo
-MATLAB-based demonstration of satellite navigation signal processing, digital modulation, spectral analysis, sequence correlation, channel coding and Monte Carlo performance evaluation.
-
 # LEO PNT Signal Processing and Performance Analysis
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-Scientific_Computing-E16737)
@@ -8,6 +5,36 @@ MATLAB-based demonstration of satellite navigation signal processing, digital mo
 ![Satellite Navigation](https://img.shields.io/badge/Satellite_Navigation-LEO_PNT-00599C)
 ![Research](https://img.shields.io/badge/Research-Portfolio-purple)
 ![Simulation](https://img.shields.io/badge/Simulation-Monte_Carlo-green)
+
+## Technical Research Experience
+
+Through my research experience at Tampere University,
+I have worked with technical areas including:
+
+- MATLAB-based scientific simulation
+- Digital navigation signal modulation
+- Pseudorandom noise (PRN) sequences
+- Power Spectral Density (PSD) analysis
+- Autocorrelation and cross-correlation analysis
+- Statistical performance evaluation
+- Spectral bandwidth and interference analysis
+- Navigation signal tracking performance
+- Monte Carlo simulations
+- Channel coding and BER evaluation
+- Computational performance analysis
+- Scientific visualization and result reporting
+
+The examples in this repository demonstrate selected
+fundamental concepts related to these technical areas.
+
+## Publication Status
+
+Research abstract accepted, with further publication
+work ongoing.
+
+The original research code, experimental configurations,
+unpublished methodologies and numerical results are
+not publicly disclosed in this repository.
 
 ## Overview
 
